@@ -7,9 +7,15 @@
 
 import SwiftUI
 import SwiftData
+import CoreText
 
 @main
 struct OnboardingApp: App {
+
+    init() {
+        FontLoader.registerAll()
+    }
+
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Item.self,

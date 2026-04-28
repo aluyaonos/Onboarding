@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+*.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcbkptlist
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Node
+node_modules/
+package-lock.json
+package.json
+
+# Claude
+CLAUDE.md
